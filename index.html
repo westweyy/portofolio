@@ -1,0 +1,934 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Muhammad Arif Fuad Shafwan | Portofolio Sistem Informasi</title>
+    <meta
+      name="description"
+      content="Portofolio Muhammad Arif Fuad Shafwan, mahasiswa Sistem Informasi Universitas Pamulang Kampus Serang. Berisi profil, keahlian, proyek, serta kontak."
+    />
+    <meta name="author" content="Muhammad Arif Fuad Shafwan" />
+    <meta name="theme-color" content="#ebe6dd" />
+
+    <!-- Pratinjau tautan saat situs dibagikan -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Muhammad Arif Fuad Shafwan | Portofolio Sistem Informasi" />
+    <meta
+      property="og:description"
+      content="Mahasiswa Sistem Informasi Universitas Pamulang Kampus Serang dengan ketertarikan pada pengembangan perangkat lunak, jaringan komputer, dan infrastruktur teknologi."
+    />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:url" content="https://ariffuad.my.id/" />
+    <meta property="og:image" content="https://ariffuad.my.id/img/og-portofolio.png" />
+    <meta property="og:image:alt" content="Ilustrasi portofolio Muhammad Arif Fuad Shafwan" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://ariffuad.my.id/img/og-portofolio.png" />
+
+    <!-- Favicon: SVG inline. GANTI bila sudah punya logo sendiri. -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f4f0e8'/%3E%3Ccircle cx='25' cy='25' r='13' fill='%232f5bff'/%3E%3Ccircle cx='44' cy='44' r='7' fill='%23ff7a2f'/%3E%3C/svg%3E"
+    />
+
+    <!-- Font Poppins: display dan teks utama, dimuat dengan display=swap -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+    />
+
+    <!-- Bootstrap 5.3.x lewat jsDelivr -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+    <!-- =========================================================
+     NAVBAR: fixed-top, collapse di mobile, penanda link aktif
+     ========================================================= -->
+    <header>
+      <nav class="navbar navbar-expand-lg fixed-top site-nav" id="mainNav" aria-label="Navigasi utama">
+        <div class="container">
+          <a class="navbar-brand" href="#home">Arif Fuad<span class="brand-dot">.</span></a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navMenu"
+            aria-controls="navMenu"
+            aria-expanded="false"
+            aria-label="Buka menu navigasi"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+              <li class="nav-item"><a class="nav-link" href="#home">Beranda</a></li>
+              <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+              <li class="nav-item"><a class="nav-link" href="#skills">Keahlian</a></li>
+              <li class="nav-item"><a class="nav-link" href="#portfolio">Proyek</a></li>
+              <li class="nav-item"><a class="nav-link nav-contact" href="#contact">Kontak</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- =======================================================
+       01. HERO: kanvas 3D Three.js sebagai latar
+       ======================================================= -->
+      <section class="hero" id="home" aria-label="Beranda">
+        <h1 class="visually-hidden">Portofolio Muhammad Arif Fuad Shafwan</h1>
+        <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+        <p class="hero-fallback" aria-hidden="true">Portofolio</p>
+      </section>
+
+      <!-- =======================================================
+       02. TENTANG: foto profil, data diri, pendidikan
+       ======================================================= -->
+      <section class="section" id="about" aria-label="Tentang saya">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-index" aria-hidden="true">01</span>
+            <div>
+              <h2 class="section-title">Tentang saya</h2>
+              <p class="section-lead">Profil, pendidikan, dan pengalaman saya.</p>
+            </div>
+          </div>
+
+          <div class="row g-4 g-lg-5 align-items-start">
+            <div class="col-lg-4">
+              <figure class="profile-figure">
+                <!-- GANTI: img/profil.svg dengan foto asli, mis. img/profile.jpg (rasio 4:5). -->
+                <img
+                  class="profile-photo"
+                  src="img/profile.jpeg"
+                  alt="Foto profil Muhammad Arif Fuad Shafwan (ilustrasi sementara)"
+                  width="800"
+                  height="1000"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption class="profile-caption">
+                  <strong>Muhammad Arif Fuad Shafwan</strong>
+                  <span>Sistem Informasi, Universitas Pamulang Kampus Serang</span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="col-lg-8">
+              <div class="about-copy">
+                <p>
+                  Saya merupakan mahasiswa Program Studi Sistem Informasi di Universitas Pamulang Kampus Serang yang
+                  memiliki ketertarikan pada bidang teknologi informasi, khususnya pengembangan perangkat lunak,
+                  pengelolaan sistem, jaringan komputer, dan infrastruktur teknologi.
+                </p>
+                <p>
+                  Selama menjalani perkuliahan, saya berusaha mengembangkan kemampuan melalui pembelajaran akademik
+                  maupun pengalaman mengerjakan berbagai proyek. Saya memiliki ketertarikan dalam memahami bagaimana
+                  sebuah sistem dirancang, dikembangkan, dan diterapkan untuk menyelesaikan permasalahan nyata.
+                </p>
+                <p>
+                  Saya terbiasa mempelajari teknologi baru, mencari referensi, mengevaluasi solusi, serta mencoba
+                  menerapkan pengetahuan yang saya peroleh ke dalam proyek. Bagi saya, setiap proyek merupakan
+                  kesempatan untuk meningkatkan kemampuan, memperluas wawasan, dan membangun pengalaman di bidang
+                  teknologi informasi.
+                </p>
+                <p>
+                  Saat ini, saya terus mengembangkan kompetensi di bidang backend development dan networking sebagai
+                  bagian dari perjalanan saya untuk menjadi seorang profesional di bidang teknologi informasi.
+                </p>
+              </div>
+
+              <dl class="facts row g-0">
+                <div class="col-sm-6 fact-item">
+                  <dt>Nama lengkap</dt>
+                  <dd>Muhammad Arif Fuad Shafwan</dd>
+                </div>
+                <div class="col-sm-6 fact-item">
+                  <dt>Kampus</dt>
+                  <dd>Universitas Pamulang Kampus Serang</dd>
+                </div>
+                <div class="col-sm-6 fact-item">
+                  <dt>Program studi</dt>
+                  <dd>Sistem Informasi</dd>
+                </div>
+                <div class="col-sm-6 fact-item">
+                  <!-- GANTI: domisili asli, mis. "Kota Tangerang Selatan, Banten". -->
+                  <dt>Domisili</dt>
+                  <dd>Kota Serang, Banten</dd>
+                </div>
+                <div class="col-sm-6 fact-item">
+                  <!-- GANTI: alamat email asli. -->
+                  <dt>Email</dt>
+                  <dd>ariffuad0690@gmail.com</dd>
+                </div>
+                <div class="col-sm-6 fact-item">
+                  <dt>Bidang</dt>
+                  <dd>Pengembangan perangkat lunak, jaringan komputer, infrastruktur TI</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+
+          <div class="row g-4 g-lg-5 mt-1 mt-lg-2">
+            <div class="col-md-6">
+              <div class="info-panel">
+                <h2 class="info-title">Pendidikan</h2>
+                <ol class="timeline">
+                  <li>
+                    <span class="timeline-dot" aria-hidden="true"></span>
+                    <div>
+                      <h3 class="timeline-title">S1 Sistem Informasi</h3>
+                      <p class="timeline-place">Universitas Pamulang Kampus Serang</p>
+                      <p class="timeline-note">
+                        Sedang ditempuh. Fokus pada basis data, analisis dan perancangan sistem, serta pemrograman web.
+                      </p>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="info-panel">
+                <h2 class="info-title">Pengalaman</h2>
+                <ol class="timeline">
+                  <li>
+                    <span class="timeline-dot" aria-hidden="true"></span>
+                    <div>
+                      <h3 class="timeline-title">Web Development</h3>
+                      <p class="timeline-place">Academic &amp; Personal Projects</p>
+                      <p class="timeline-note">
+                        Memiliki pengalaman dalam merancang dan mengembangkan aplikasi berbasis web untuk memenuhi
+                        kebutuhan akademik maupun menyelesaikan permasalahan tertentu.
+                      </p>
+                    </div>
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+       03. KEAHLIAN: progress bar, tools, soft skills
+       ======================================================= -->
+      <section class="section section-tint" id="skills" aria-label="Keahlian">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-index" aria-hidden="true">02</span>
+            <div>
+              <h2 class="section-title">Keahlian</h2>
+              <p class="section-lead">Kemampuan yang saya latih di perkuliahan dan proyek pribadi.</p>
+            </div>
+          </div>
+
+          <div class="row g-4 g-lg-5">
+            <div class="col-lg-7">
+              <h3 class="group-title">Kemampuan teknis</h3>
+              <!-- CATATAN: nilai progress masih contoh. GANTI angka, teks, dan data-value sesuai kemampuan asli. -->
+              <div class="skill-list">
+                <div class="skill-item">
+                  <div class="skill-label"><span>Pengembangan web</span><span class="skill-value">78%</span></div>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="Pengembangan web"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="78"
+                  >
+                    <div class="progress-bar" data-value="78"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-label"><span>Analisis data</span><span class="skill-value">68%</span></div>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="Analisis data"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="68"
+                  >
+                    <div class="progress-bar" data-value="68"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-label"><span>Perancangan sistem</span><span class="skill-value">72%</span></div>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="Perancangan sistem"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="72"
+                  >
+                    <div class="progress-bar" data-value="72"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-label"><span>Basis data dan SQL</span><span class="skill-value">70%</span></div>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="Basis data dan SQL"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="70"
+                  >
+                    <div class="progress-bar" data-value="70"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-label"><span>HTML, CSS, JavaScript</span><span class="skill-value">75%</span></div>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="HTML, CSS, dan JavaScript"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="75"
+                  >
+                    <div class="progress-bar" data-value="75"></div>
+                  </div>
+                </div>
+                <div class="skill-item">
+                  <div class="skill-label"><span>PHP dan Laravel</span><span class="skill-value">65%</span></div>
+                  <div
+                    class="progress"
+                    role="progressbar"
+                    aria-label="PHP dan Laravel"
+                    aria-valuemin="0"
+                    aria-valuemax="100"
+                    aria-valuenow="65"
+                  >
+                    <div class="progress-bar" data-value="65"></div>
+                  </div>
+                </div>
+              </div>
+              <p class="small text-muted mt-3 mb-0">
+                Angka progress di atas masih contoh dan perlu disesuaikan sendiri.
+              </p>
+            </div>
+
+            <div class="col-lg-5">
+              <h3 class="group-title">Tools yang digunakan</h3>
+              <ul class="tag-list" aria-label="Alat dan teknologi">
+                <li class="tag">HTML</li>
+                <li class="tag">CSS</li>
+                <li class="tag">JavaScript</li>
+                <li class="tag">Bootstrap</li>
+                <li class="tag">Tailwind CSS</li>
+                <li class="tag">PHP</li>
+                <li class="tag">Laravel</li>
+                <li class="tag">MySQL</li>
+                <li class="tag">Git</li>
+                <li class="tag">Figma</li>
+                <li class="tag">Chart.js</li>
+              </ul>
+
+              <h3 class="group-title mt-4">Kemampuan Non-Teknis</h3>
+              <ul class="tag-list" aria-label="Kemampuan antarorang">
+                <li class="tag tag-soft">Komunikasi</li>
+                <li class="tag tag-soft">Kerja sama tim</li>
+                <li class="tag tag-soft">Manajemen waktu</li>
+                <li class="tag tag-soft">Pemecahan masalah</li>
+                <li class="tag tag-soft">Ketelitian</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =======================================================
+       04. PROYEK: filter kategori, kartu, modal detail
+       ======================================================= -->
+      <section class="section" id="portfolio" aria-label="Proyek dan karya">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-index" aria-hidden="true">03</span>
+            <div>
+              <h2 class="section-title">Proyek pilihan</h2>
+              <p class="section-lead">
+                Lima proyek: satu proyek nyata dan empat contoh tugas yang saya tandai dengan jelas.
+              </p>
+            </div>
+          </div>
+
+          <div class="filter-bar">
+            <span class="filter-label" id="filterLabel">Filter kategori</span>
+            <div class="filter-buttons" role="group" aria-labelledby="filterLabel">
+              <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">Semua</button>
+              <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web</button>
+              <button class="filter-btn" type="button" data-filter="sistem" aria-pressed="false">
+                Sistem Informasi
+              </button>
+              <button class="filter-btn" type="button" data-filter="data" aria-pressed="false">Data</button>
+              <button class="filter-btn" type="button" data-filter="kuliah" aria-pressed="false">Tugas Kuliah</button>
+            </div>
+          </div>
+          <p class="filter-status" id="filterStatus" role="status" aria-live="polite">Menampilkan 5 proyek.</p>
+
+          <div class="row g-4" id="projectGrid">
+            <!-- Proyek 1: contoh -->
+            <div class="col-12 col-md-6 col-lg-4 project-item" data-category="sistem kuliah">
+              <article class="card project-card h-100">
+                <img
+                  class="card-img-top project-thumb"
+                  src="img/proyek-akademik.svg"
+                  alt="Ilustrasi antarmuka sistem informasi akademik"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex flex-wrap gap-2 mb-2">
+                    <span class="badge badge-sistem">Sistem Informasi</span>
+                    <span class="badge badge-contoh">Contoh</span>
+                  </div>
+                  <h3 class="card-title h5">Sistem Informasi Akademik</h3>
+                  <p class="card-text">
+                    Aplikasi untuk mengelola data mahasiswa, jadwal kuliah, kartu rencana studi, dan nilai. Admin
+                    mengatur kelas, mahasiswa melihat jadwal dan hasil studi, dosen mengisi nilai per mata kuliah.
+                  </p>
+                  <ul class="tag-list tag-list-sm mb-3" aria-label="Alat yang dipakai">
+                    <li class="tag">PHP</li>
+                    <li class="tag">MySQL</li>
+                    <li class="tag">Bootstrap</li>
+                  </ul>
+                  <div class="mt-auto">
+                    <button
+                      class="btn btn-ink w-100"
+                      type="button"
+                      data-bs-toggle="modal"
+                      data-bs-target="#projectModal"
+                      data-title="Sistem Informasi Akademik"
+                      data-category="Sistem Informasi · Tugas Kuliah"
+                      data-example="true"
+                      data-image="img/proyek-akademik.svg"
+                      data-image-alt="Ilustrasi antarmuka sistem informasi akademik"
+                      data-desc="Aplikasi untuk mengelola data mahasiswa, jadwal kuliah, kartu rencana studi, dan nilai. Admin mengatur kelas dan dosen, mahasiswa melihat jadwal serta hasil studi, sedangkan dosen mengisi nilai per mata kuliah. Latihan ini menekankan alur CRUD dan relasi tabel yang rapi."
+                      data-tools="PHP, MySQL, Bootstrap, HTML, CSS"
+                      data-demo="#"
+                      data-repo="#"
+                      data-note="Proyek contoh untuk memenuhi tugas. Ganti dengan proyek akademik yang benar-benar Anda kerjakan."
+                    >
+                      Detail proyek
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Proyek 2: contoh -->
+            <div class="col-12 col-md-6 col-lg-4 project-item" data-category="web kuliah">
+              <article class="card project-card h-100">
+                <img
+                  class="card-img-top project-thumb"
+                  src="img/proyek-perpustakaan.svg"
+                  alt="Ilustrasi katalog buku pada aplikasi perpustakaan digital"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex flex-wrap gap-2 mb-2">
+                    <span class="badge badge-web">Web</span>
+                    <span class="badge badge-contoh">Contoh</span>
+                  </div>
+                  <h3 class="card-title h5">Aplikasi Perpustakaan Digital</h3>
+                  <p class="card-text">
+                    Katalog buku dengan pencarian judul dan penulis, pencatatan peminjaman, serta pengingat tanggal
+                    kembali. Petugas dapat menambah koleksi dan melihat daftar buku yang sedang dipinjam.
+                  </p>
+                  <ul class="tag-list tag-list-sm mb-3" aria-label="Alat yang dipakai">
+                    <li class="tag">PHP</li>
+                    <li class="tag">MySQL</li>
+                    <li class="tag">JavaScript</li>
+                  </ul>
+                  <div class="mt-auto">
+                    <button
+                      class="btn btn-ink w-100"
+                      type="button"
+                      data-bs-toggle="modal"
+                      data-bs-target="#projectModal"
+                      data-title="Aplikasi Perpustakaan Digital"
+                      data-category="Web · Tugas Kuliah"
+                      data-example="true"
+                      data-image="img/proyek-perpustakaan.svg"
+                      data-image-alt="Ilustrasi katalog buku pada aplikasi perpustakaan digital"
+                      data-desc="Katalog buku dengan pencarian judul dan penulis, pencatatan peminjaman, serta pengingat tanggal kembali. Petugas dapat menambah koleksi dan melihat daftar buku yang sedang dipinjam. Saya membuatnya untuk melatih pencarian data dan validasi stok."
+                      data-tools="PHP, MySQL, JavaScript, Bootstrap"
+                      data-demo="#"
+                      data-repo="#"
+                      data-note="Proyek contoh untuk memenuhi tugas. Ganti dengan proyek perpustakaan yang benar-benar Anda kerjakan."
+                    >
+                      Detail proyek
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Proyek 3: contoh -->
+            <div class="col-12 col-md-6 col-lg-4 project-item" data-category="data">
+              <article class="card project-card h-100">
+                <img
+                  class="card-img-top project-thumb"
+                  src="img/proyek-dashboard.svg"
+                  alt="Ilustrasi grafik dan ringkasan pada dashboard analisis data"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex flex-wrap gap-2 mb-2">
+                    <span class="badge badge-data">Data</span>
+                    <span class="badge badge-contoh">Contoh</span>
+                  </div>
+                  <h3 class="card-title h5">Dashboard Analisis Data</h3>
+                  <p class="card-text">
+                    Dasbor untuk membaca tren penjualan bulanan lewat grafik batang dan garis, lengkap dengan ringkasan
+                    angka utama. Data contoh dimuat dari berkas CSV, lalu diolah dan ditampilkan per kategori.
+                  </p>
+                  <ul class="tag-list tag-list-sm mb-3" aria-label="Alat yang dipakai">
+                    <li class="tag">JavaScript</li>
+                    <li class="tag">Chart.js</li>
+                    <li class="tag">CSV</li>
+                  </ul>
+                  <div class="mt-auto">
+                    <button
+                      class="btn btn-ink w-100"
+                      type="button"
+                      data-bs-toggle="modal"
+                      data-bs-target="#projectModal"
+                      data-title="Dashboard Analisis Data"
+                      data-category="Data"
+                      data-example="true"
+                      data-image="img/proyek-dashboard.svg"
+                      data-image-alt="Ilustrasi grafik dan ringkasan pada dashboard analisis data"
+                      data-desc="Dasbor untuk membaca tren penjualan bulanan lewat grafik batang dan garis, lengkap dengan ringkasan angka utama. Data contoh dimuat dari berkas CSV, lalu diolah dan ditampilkan per kategori. Tujuannya melatih pembersihan data dan pemilihan grafik yang sesuai pertanyaan."
+                      data-tools="JavaScript, Chart.js, HTML, CSS"
+                      data-demo="#"
+                      data-repo="#"
+                      data-note="Proyek contoh untuk memenuhi tugas. Ganti dengan analisis data yang benar-benar Anda kerjakan."
+                    >
+                      Detail proyek
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Proyek 4: contoh -->
+            <div class="col-12 col-md-6 col-lg-4 project-item" data-category="sistem web">
+              <article class="card project-card h-100">
+                <img
+                  class="card-img-top project-thumb"
+                  src="img/proyek-pengaduan.svg"
+                  alt="Ilustrasi formulir dan status pengaduan masyarakat"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex flex-wrap gap-2 mb-2">
+                    <span class="badge badge-sistem">Sistem Informasi</span>
+                    <span class="badge badge-contoh">Contoh</span>
+                  </div>
+                  <h3 class="card-title h5">Sistem Pengaduan Masyarakat</h3>
+                  <p class="card-text">
+                    Warga mengirim pengaduan lewat formulir, lalu memantau status dari diterima sampai selesai. Petugas
+                    dapat mengubah status dan menambahkan catatan tindak lanjut pada setiap laporan.
+                  </p>
+                  <ul class="tag-list tag-list-sm mb-3" aria-label="Alat yang dipakai">
+                    <li class="tag">Laravel</li>
+                    <li class="tag">MySQL</li>
+                    <li class="tag">Bootstrap</li>
+                  </ul>
+                  <div class="mt-auto">
+                    <button
+                      class="btn btn-ink w-100"
+                      type="button"
+                      data-bs-toggle="modal"
+                      data-bs-target="#projectModal"
+                      data-title="Sistem Pengaduan Masyarakat"
+                      data-category="Sistem Informasi · Web"
+                      data-example="true"
+                      data-image="img/proyek-pengaduan.svg"
+                      data-image-alt="Ilustrasi formulir dan status pengaduan masyarakat"
+                      data-desc="Warga mengirim pengaduan lewat formulir, lalu memantau status dari diterima sampai selesai. Petugas dapat mengubah status dan menambahkan catatan tindak lanjut pada setiap laporan. Saya memakai alur ini untuk melatih perancangan status dan hak akses."
+                      data-tools="Laravel, MySQL, Bootstrap, DomPDF"
+                      data-demo="#"
+                      data-repo="#"
+                      data-note="Proyek contoh untuk memenuhi tugas. Ganti dengan proyek pengaduan yang benar-benar Anda kerjakan."
+                    >
+                      Detail proyek
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- Proyek 5: nyata, situs yang sedang dibuka -->
+            <div class="col-12 col-md-6 col-lg-4 project-item" data-category="web">
+              <article class="card project-card h-100">
+                <img
+                  class="card-img-top project-thumb"
+                  src="img/proyek-portofolio.svg"
+                  alt="Ilustrasi halaman portofolio dengan huruf 3D"
+                  width="1200"
+                  height="750"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div class="card-body d-flex flex-column">
+                  <div class="d-flex flex-wrap gap-2 mb-2">
+                    <span class="badge badge-web">Web</span>
+                    <span class="badge badge-nyata">Proyek nyata</span>
+                  </div>
+                  <h3 class="card-title h5">Website Portofolio Ini</h3>
+                  <p class="card-text">
+                    Situs yang sedang Anda buka, dibangun dengan HTML, CSS, JavaScript, dan Bootstrap 5. Bagian hero
+                    memakai Three.js untuk huruf dan objek 3D, dengan cadangan tampilan biasa bila WebGL tidak tersedia.
+                  </p>
+                  <ul class="tag-list tag-list-sm mb-3" aria-label="Alat yang dipakai">
+                    <li class="tag">Bootstrap</li>
+                    <li class="tag">JavaScript</li>
+                    <li class="tag">Three.js</li>
+                  </ul>
+                  <div class="mt-auto">
+                    <button
+                      class="btn btn-ink w-100"
+                      type="button"
+                      data-bs-toggle="modal"
+                      data-bs-target="#projectModal"
+                      data-title="Website Portofolio Ini"
+                      data-category="Web"
+                      data-example="false"
+                      data-image="img/proyek-portofolio.svg"
+                      data-image-alt="Ilustrasi halaman portofolio dengan huruf 3D"
+                      data-desc="Situs yang sedang Anda buka, dibangun dengan HTML, CSS, JavaScript, dan Bootstrap 5. Bagian hero memakai Three.js untuk huruf dan objek 3D, dengan cadangan tampilan biasa bila WebGL tidak tersedia. Proyek ini sekaligus menjadi tugas kuliah dan wadah untuk memperbarui daftar karya."
+                      data-tools="HTML, CSS, JavaScript, Bootstrap 5, Three.js"
+                      data-demo="https://ariffuad.my.id"
+                      data-repo="#"
+                      data-note="Kode situs ini ada di folder proyek. Tautan repositori belum diisi."
+                    >
+                      Detail proyek
+                    </button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <p class="empty-state" id="projectEmpty" hidden>Tidak ada proyek pada kategori ini.</p>
+        </div>
+      </section>
+
+      <!-- =======================================================
+       05. KONTAK: formulir validasi + daftar kontak
+       ======================================================= -->
+      <section class="section section-tint" id="contact" aria-label="Kontak">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-index" aria-hidden="true">04</span>
+            <div>
+              <h2 class="section-title">Kontak</h2>
+              <p class="section-lead">Kirim pesan lewat formulir, atau pakai tautan kontak di samping.</p>
+            </div>
+          </div>
+
+          <div class="row g-4 g-lg-5">
+            <div class="col-lg-7">
+              <h3 class="group-title">Kirim pesan</h3>
+              <p class="form-note">
+                Formulir ini tidak mengirim data ke server. Setelah semua isian valid, browser akan membuka aplikasi
+                email dengan isi pesan yang sudah terisi.
+              </p>
+              <!-- GANTI: data-mailto dengan alamat email asli. -->
+              <form id="contactForm" class="needs-validation" data-mailto="ariffuad0690@gmail.com" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="contactName" class="form-label">Nama</label>
+                    <input type="text" class="form-control" id="contactName" name="nama" autocomplete="name" required />
+                    <div class="invalid-feedback">Mohon isi nama Anda.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label for="contactEmail" class="form-label">Email</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="contactEmail"
+                      name="email"
+                      autocomplete="email"
+                      required
+                    />
+                    <div class="invalid-feedback">Mohon isi alamat email yang valid.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="contactSubject" class="form-label">Subjek</label>
+                    <input type="text" class="form-control" id="contactSubject" name="subjek" required />
+                    <div class="invalid-feedback">Mohon isi subjek pesan.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="contactMessage" class="form-label">Pesan</label>
+                    <textarea
+                      class="form-control"
+                      id="contactMessage"
+                      name="pesan"
+                      rows="5"
+                      minlength="10"
+                      required
+                    ></textarea>
+                    <div class="invalid-feedback">Mohon tulis pesan minimal 10 karakter.</div>
+                  </div>
+                  <div class="col-12 d-flex flex-wrap align-items-center gap-3">
+                    <button type="submit" class="btn btn-ink btn-lg">Siapkan email</button>
+                    <span class="form-status" id="formStatus" role="status" aria-live="polite"></span>
+                  </div>
+                </div>
+              </form>
+            </div>
+
+            <div class="col-lg-5">
+              <h3 class="group-title">Tautan kontak</h3>
+              <ul class="contact-list list-unstyled">
+                <li>
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="20"
+                      height="20"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect x="3" y="5" width="18" height="14" rx="3" />
+                      <path d="M4 7l8 6 8-6" />
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-label">Email</span>
+                    <!-- GANTI: alamat email asli. -->
+                    <a href="mailto:ganti@email.com">ariffuad0690@gmail.com</a>
+                    <span class="badge badge-contoh ms-1"></span>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="20"
+                      height="20"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M4 20l1.4-4.2A8 8 0 1112 20a8 8 0 01-3.8-1z" />
+                      <path d="M9 9c0 3 3 6 6 6" />
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-label">WhatsApp</span>
+                    <!-- GANTI: nomor WhatsApp asli, lalu ubah menjadi tautan https://wa.me/6287724006035.... -->
+                    <span class="is-placeholder">+62-877-2400-6035</span>
+                    <span class="badge badge-contoh ms-1"></span>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="20"
+                      height="20"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M9 19c-4 1.5-4-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.3 4.3 0 00-.1-3.2s-1-.3-3.4 1.3a11.6 11.6 0 00-6 0C6.8 2.6 5.8 2.9 5.8 2.9a4.3 4.3 0 00-.1 3.2A4.6 4.6 0 004.4 9.3c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"
+                      />
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-label">GitHub</span>
+                    <!-- GANTI: URL profil GitHub asli. -->
+                    <a href="https://github.com/westweyy" target="_blank" rel="noopener">Arif Fuad</a>
+                    <span class="badge badge-contoh ms-1"></span>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="20"
+                      height="20"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="M7 10v7M7 7v.01M11 17v-4.5a2.5 2.5 0 015 0V17M11 10v7" />
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-label">LinkedIn</span>
+                    <!-- GANTI: URL profil LinkedIn asli. -->
+                    <a href="https://www.linkedin.com/in/" target="_blank" rel="noopener"
+                      >Arif Fuad</a
+                    >
+                    <span class="badge badge-contoh ms-1"></span>
+                  </div>
+                </li>
+                <li>
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 24 24"
+                      width="20"
+                      height="20"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect x="4" y="4" width="16" height="16" rx="5" />
+                      <circle cx="12" cy="12" r="3.6" />
+                      <circle cx="17" cy="7" r=".6" fill="currentColor" />
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-label">Instagram</span>
+                    <!-- GANTI: URL profil Instagram asli. -->
+                    <a href="https://www.instagram.com/arif.fuad_" target="_blank" rel="noopener">arif.fuad_</a>
+                    <span class="badge badge-contoh ms-1"></span>
+                  </div>
+                </li>
+              </ul>
+              <p class="small text-muted mt-3 mb-0">
+                <!-- Tautan sosial di atas masih placeholder. Ganti dengan alamat profil Anda sebelum situs dipublikasikan. -->
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================
+     FOOTER: hak cipta, tautan cepat, tahun otomatis
+     ========================================================= -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-6">
+            <p class="footer-brand">Arif Fuad<span class="brand-dot">.</span></p>
+            <p class="footer-text">
+              Portofolio pribadi Muhammad Arif Fuad Shafwan, mahasiswa Sistem Informasi Universitas Pamulang Kampus
+              Serang. Dibuat sebagai tugas kuliah pengembangan web.
+            </p>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <h2 class="footer-title">Tautan cepat</h2>
+            <ul class="footer-links list-unstyled">
+              <li><a href="#home">Beranda</a></li>
+              <li><a href="#about">Tentang</a></li>
+              <li><a href="#skills">Keahlian</a></li>
+              <li><a href="#portfolio">Proyek</a></li>
+              <li><a href="#contact">Kontak</a></li>
+            </ul>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <h2 class="footer-title">Catatan</h2>
+            <p class="footer-text">
+              Situs ini dibuat untuk tugas kuliah. Proyek bertanda Contoh adalah latihan, bukan pekerjaan untuk klien.
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p class="mb-0">© <span id="year">2026</span> Muhammad Arif Fuad Shafwan. Hak cipta dilindungi.</p>
+          <p class="mb-0">HTML, CSS, JavaScript, Bootstrap 5.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Tombol kembali ke atas -->
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas" hidden>
+      <svg
+        viewBox="0 0 24 24"
+        width="20"
+        height="20"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <path d="M12 20V4M6 10l6-6 6 6" />
+      </svg>
+    </button>
+
+    <!-- =========================================================
+     MODAL DETAIL PROYEK: isi diambil dari atribut data-* tombol
+     ========================================================= -->
+    <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+      <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+          <div class="modal-header align-items-start">
+            <div>
+              <span class="badge badge-contoh mb-2 d-none" id="projectModalBadge">Contoh</span>
+              <h2 class="modal-title fs-4" id="projectModalTitle">Detail proyek</h2>
+              <p class="modal-category mb-0" id="projectModalCategory"></p>
+            </div>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+          </div>
+          <div class="modal-body" tabindex="0">
+            <img
+              class="img-fluid rounded project-modal-img"
+              id="projectModalImage"
+              src="img/proyek-portofolio.svg"
+              alt=""
+              width="1200"
+              height="750"
+            />
+            <p class="mt-3" id="projectModalDesc"></p>
+            <h3 class="h6 group-title mb-2">Alat yang dipakai</h3>
+            <ul class="tag-list tag-list-sm" id="projectModalTools" aria-label="Alat yang dipakai pada proyek"></ul>
+            <p class="small text-muted mt-3 mb-0" id="projectModalNote"></p>
+          </div>
+          <div class="modal-footer">
+            <a class="btn btn-ink" id="projectModalDemo" hidden>Buka demo</a>
+            <a class="btn btn-outline-ink" id="projectModalDetail" hidden>Halaman detail</a>
+            <a class="btn btn-outline-ink" id="projectModalRepo" hidden>Lihat repositori</a>
+            <button type="button" class="btn btn-outline-ink" data-bs-dismiss="modal">Tutup</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Skrip: Bootstrap, Three.js, animasi hero, lalu logika situs -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+    <script src="js/hero3d.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

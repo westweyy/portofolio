@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="t d">
+  <title id="t">Website Portofolio Ini</title>
+  <desc id="d">Ilustrasi jendela peramban dengan tulisan Portofolio dan bentuk tiga dimensi.</desc>
+  <rect width="1200" height="750" fill="#ebe6dd"/>
+  <rect x="64" y="58" width="1072" height="634" rx="22" fill="#f4f0e8" stroke="#1b1a19" stroke-opacity=".14"/>
+  <path d="M64 80a22 22 0 0122-22h1028a22 22 0 0122 22v40H64z" fill="#1b1a19"/>
+  <circle cx="94" cy="89" r="7" fill="#ff7a2f"/>
+  <circle cx="118" cy="89" r="7" fill="#f4f0e8" fill-opacity=".45"/>
+  <circle cx="142" cy="89" r="7" fill="#f4f0e8" fill-opacity=".45"/>
+  <rect x="190" y="76" width="380" height="26" rx="13" fill="#f4f0e8" fill-opacity=".14"/>
+  <text x="208" y="95" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="13" fill="#f4f0e8" fill-opacity=".75">ariffuad.my.id</text>
+  <g font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="15" fill="#5f5a53">
+    <text x="108" y="160" font-weight="600">Arif Fuad.</text>
+    <text x="760" y="160">Beranda</text>
+    <text x="846" y="160">Tentang</text>
+    <text x="930" y="160">Keahlian</text>
+    <text x="1020" y="160">Proyek</text>
+  </g>
+  <rect x="760" y="176" width="304" height="2" fill="#1b1a19" fill-opacity=".1"/>
+  <text x="108" y="224" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#5f5a53">PORTOFOLIO / SISTEM INFORMASI</text>
+  <text x="104" y="336" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="-4" fill="#1b1a19">Portofolio</text>
+  <text x="108" y="388" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="21" fill="#5f5a53">Mahasiswa Sistem Informasi Universitas Pamulang Kampus Serang</text>
+  <rect x="108" y="424" width="170" height="50" rx="10" fill="#1b1a19"/>
+  <text x="140" y="455" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f0e8">Lihat proyek</text>
+  <rect x="294" y="424" width="152" height="50" rx="10" fill="none" stroke="#1b1a19" stroke-opacity=".3"/>
+  <text x="322" y="455" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#1b1a19">Hubungi saya</text>
+  <g>
+    <rect x="820" y="244" width="132" height="132" rx="30" fill="#2f5bff" transform="rotate(-12 886 310)"/>
+    <circle cx="1032" cy="304" r="46" fill="#ff7a2f"/>
+    <rect x="944" y="372" width="96" height="96" rx="24" fill="#1b1a19" transform="rotate(14 992 420)"/>
+    <circle cx="838" cy="430" r="26" fill="#2fbf6c"/>
+    <rect x="740" y="392" width="150" height="34" rx="17" fill="#ff7a2f" transform="rotate(-18 815 409)"/>
+  </g>
+  <rect x="108" y="520" width="956" height="1" fill="#1b1a19" fill-opacity=".12"/>
+  <g font-family="Poppins,Segoe UI,Arial,sans-serif">
+    <text x="108" y="562" font-size="12" font-weight="600" letter-spacing="2" fill="#5f5a53">PROYEK PILIHAN</text>
+    <text x="108" y="600" font-size="30" font-weight="700" fill="#1b1a19">Lima proyek, satu di antaranya nyata.</text>
+    <rect x="108" y="626" width="296" height="44" rx="8" fill="#e2dccf"/>
+    <rect x="420" y="626" width="296" height="44" rx="8" fill="#e2dccf"/>
+    <rect x="732" y="626" width="296" height="44" rx="8" fill="#e2dccf"/>
+  </g>
+</svg>

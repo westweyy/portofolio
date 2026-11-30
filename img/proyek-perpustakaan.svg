@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="t d">
+  <title id="t">Aplikasi Perpustakaan Digital</title>
+  <desc id="d">Ilustrasi katalog buku dengan kolom pencarian dan kartu peminjaman.</desc>
+  <rect width="1200" height="750" fill="#ebe6dd"/>
+  <rect x="74" y="64" width="1052" height="622" rx="24" fill="#f4f0e8" stroke="#1b1a19" stroke-opacity=".12"/>
+  <text x="118" y="136" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="30" font-weight="700" fill="#1b1a19">Perpustakaan Digital</text>
+  <text x="118" y="166" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="15" fill="#5f5a53">Katalog koleksi dan peminjaman</text>
+  <rect x="118" y="200" width="560" height="50" rx="12" fill="#ffffff" stroke="#1b1a19" stroke-opacity=".16"/>
+  <circle cx="146" cy="225" r="9" fill="none" stroke="#5f5a53" stroke-width="2"/>
+  <path d="M153 232l10 10" stroke="#5f5a53" stroke-width="2" stroke-linecap="round"/>
+  <text x="176" y="231" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="15" fill="#5f5a53">Cari judul, penulis, atau nomor katalog</text>
+  <rect x="694" y="200" width="152" height="50" rx="12" fill="#2f5bff"/>
+  <text x="730" y="232" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f0e8">Cari buku</text>
+  <rect x="862" y="200" width="216" height="50" rx="12" fill="#1b1a19"/>
+  <text x="892" y="232" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f0e8">Tambah koleksi</text>
+  <g font-family="Poppins,Segoe UI,Arial,sans-serif">
+    <text x="118" y="300" font-size="17" font-weight="600" fill="#1b1a19">Dipinjam saat ini</text>
+    <text x="118" y="326" font-size="13" fill="#5f5a53">3 buku, jatuh tempo terdekat 4 hari lagi</text>
+  </g>
+  <g>
+    <rect x="118" y="348" width="300" height="286" rx="16" fill="#ffffff" stroke="#1b1a19" stroke-opacity=".12"/>
+    <rect x="118" y="348" width="300" height="14" rx="7" fill="#2f5bff"/>
+    <g transform="translate(144 386)">
+      <rect width="70" height="98" rx="6" fill="#2f5bff"/>
+      <rect x="9" y="12" width="52" height="7" rx="3" fill="#f4f0e8" fill-opacity=".9"/>
+      <rect x="9" y="27" width="40" height="5" rx="2" fill="#f4f0e8" fill-opacity=".7"/>
+      <rect x="9" y="38" width="46" height="5" rx="2" fill="#f4f0e8" fill-opacity=".7"/>
+      <rect x="9" y="72" width="24" height="12" rx="3" fill="#ff7a2f"/>
+    </g>
+    <text x="238" y="410" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b1a19">Basis Data Lanjut</text>
+    <text x="238" y="436" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="13" fill="#5f5a53">Raghu Ramakrishnan</text>
+    <rect x="238" y="458" width="120" height="26" rx="13" fill="#ff7a2f" fill-opacity=".18"/>
+    <text x="252" y="476" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" fill="#b4470e">Dipinjam</text>
+    <text x="144" y="552" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="13" fill="#5f5a53">Kembali paling lambat</text>
+    <text x="144" y="580" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b1a19">12 Des 2026</text>
+    <rect x="144" y="600" width="100" height="8" rx="4" fill="#e2dccf"/>
+    <rect x="144" y="600" width="62" height="8" rx="4" fill="#ff7a2f"/>
+  </g>
+  <g>
+    <rect x="438" y="348" width="300" height="286" rx="16" fill="#ffffff" stroke="#1b1a19" stroke-opacity=".12"/>
+    <rect x="438" y="348" width="300" height="14" rx="7" fill="#ff7a2f"/>
+    <g transform="translate(464 386)">
+      <rect width="70" height="98" rx="6" fill="#1b1a19"/>
+      <rect x="9" y="12" width="52" height="7" rx="3" fill="#f4f0e8" fill-opacity=".9"/>
+      <rect x="9" y="27" width="40" height="5" rx="2" fill="#f4f0e8" fill-opacity=".7"/>
+      <rect x="9" y="38" width="46" height="5" rx="2" fill="#f4f0e8" fill-opacity=".7"/>
+      <rect x="9" y="72" width="24" height="12" rx="3" fill="#2f5bff"/>
+    </g>
+    <text x="558" y="410" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="17" font-weight="600" fill="#1b1a19">Analisis Data</text>
+    <text x="558" y="436" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="13" fill="#5f5a53">Foster Provost</text>
+    <rect x="558" y="458" width="120" height="26" rx="13" fill="#2fbf6c" fill-opacity=".18"/>
+    <text x="572" y="476" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600" fill="#17894a">Tersedia</text>
+    <text x="464" y="552" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="13" fill="#5f5a53">Rak</text>
+    <text x="464" y="580" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#1b1a19">SI-04-12</text>
+    <rect x="464" y="600" width="100" height="8" rx="4" fill="#e2dccf"/>
+    <rect x="464" y="600" width="100" height="8" rx="4" fill="#2fbf6c"/>
+  </g>
+  <g>
+    <rect x="758" y="348" width="320" height="286" rx="16" fill="#1b1a19"/>
+    <text x="786" y="392" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="15" fill="#f4f0e8" fill-opacity=".8">Ringkasan koleksi</text>
+    <text x="786" y="446" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="40" font-weight="700" fill="#f4f0e8">1.248</text>
+    <text x="786" y="470" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="13" fill="#f4f0e8" fill-opacity=".7">judul buku</text>
+    <g font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="13" fill="#f4f0e8" fill-opacity=".8">
+      <text x="786" y="518">Fiksi</text><rect x="880" y="508" width="160" height="8" rx="4" fill="#f4f0e8" fill-opacity=".2"/><rect x="880" y="508" width="96" height="8" rx="4" fill="#2f5bff"/>
+      <text x="786" y="554">Teknologi</text><rect x="880" y="544" width="160" height="8" rx="4" fill="#f4f0e8" fill-opacity=".2"/><rect x="880" y="544" width="132" height="8" rx="4" fill="#ff7a2f"/>
+      <text x="786" y="590">Sejarah</text><rect x="880" y="580" width="160" height="8" rx="4" fill="#f4f0e8" fill-opacity=".2"/><rect x="880" y="580" width="64" height="8" rx="4" fill="#2fbf6c"/>
+    </g>
+  </g>
+</svg>

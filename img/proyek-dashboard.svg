@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="t d">
+  <title id="t">Dashboard Analisis Data</title>
+  <desc id="d">Ilustrasi dasbor berisi grafik batang, grafik garis, dan ringkasan angka penjualan.</desc>
+  <rect width="1200" height="750" fill="#ebe6dd"/>
+  <rect x="70" y="56" width="1060" height="638" rx="24" fill="#1b1a19"/>
+  <text x="114" y="118" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="26" font-weight="700" fill="#f4f0e8">Analisis Penjualan</text>
+  <text x="114" y="146" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="14" fill="#f4f0e8" fill-opacity=".65">Januari sampai Desember 2026</text>
+  <rect x="852" y="92" width="236" height="46" rx="12" fill="#f4f0e8" fill-opacity=".1" stroke="#f4f0e8" stroke-opacity=".2"/>
+  <text x="876" y="120" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="14" fill="#f4f0e8">Unduh laporan CSV</text>
+  <g font-family="Poppins,Segoe UI,Arial,sans-serif">
+    <rect x="114" y="176" width="228" height="104" rx="14" fill="#f4f0e8" fill-opacity=".08"/>
+    <text x="136" y="208" font-size="13" fill="#f4f0e8" fill-opacity=".65">Total penjualan</text>
+    <text x="136" y="248" font-size="30" font-weight="700" fill="#f4f0e8">Rp 248 jt</text>
+    <rect x="362" y="176" width="228" height="104" rx="14" fill="#f4f0e8" fill-opacity=".08"/>
+    <text x="384" y="208" font-size="13" fill="#f4f0e8" fill-opacity=".65">Transaksi</text>
+    <text x="384" y="248" font-size="30" font-weight="700" fill="#f4f0e8">1.842</text>
+    <rect x="610" y="176" width="228" height="104" rx="14" fill="#f4f0e8" fill-opacity=".08"/>
+    <text x="632" y="208" font-size="13" fill="#f4f0e8" fill-opacity=".65">Rata-rata keranjang</text>
+    <text x="632" y="248" font-size="30" font-weight="700" fill="#f4f0e8">Rp 134 rb</text>
+    <rect x="858" y="176" width="230" height="104" rx="14" fill="#2f5bff"/>
+    <text x="880" y="208" font-size="13" fill="#f4f0e8" fill-opacity=".85">Bulan terbaik</text>
+    <text x="880" y="248" font-size="30" font-weight="700" fill="#f4f0e8">Desember</text>
+  </g>
+  <g>
+    <rect x="114" y="308" width="560" height="346" rx="16" fill="#f4f0e8" fill-opacity=".06"/>
+    <text x="138" y="342" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f0e8">Penjualan per bulan</text>
+    <g stroke="#f4f0e8" stroke-opacity=".1">
+      <line x1="138" y1="400" x2="652" y2="400"/>
+      <line x1="138" y1="462" x2="652" y2="462"/>
+      <line x1="138" y1="524" x2="652" y2="524"/>
+      <line x1="138" y1="586" x2="652" y2="586"/>
+    </g>
+    <g fill="#ff7a2f">
+      <rect x="150" y="520" width="28" height="68" rx="4"/>
+      <rect x="192" y="498" width="28" height="90" rx="4"/>
+      <rect x="234" y="510" width="28" height="78" rx="4"/>
+      <rect x="276" y="474" width="28" height="114" rx="4"/>
+      <rect x="318" y="490" width="28" height="98" rx="4"/>
+      <rect x="360" y="454" width="28" height="134" rx="4"/>
+      <rect x="402" y="468" width="28" height="120" rx="4"/>
+      <rect x="444" y="430" width="28" height="158" rx="4"/>
+      <rect x="486" y="446" width="28" height="142" rx="4"/>
+      <rect x="528" y="412" width="28" height="176" rx="4"/>
+      <rect x="570" y="428" width="28" height="160" rx="4"/>
+      <rect x="612" y="388" width="28" height="200" rx="4" fill="#2f5bff"/>
+    </g>
+    <g font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="11" fill="#f4f0e8" fill-opacity=".55">
+      <text x="152" y="612">Jan</text><text x="236" y="612">Mar</text><text x="320" y="612">Mei</text><text x="404" y="612">Jul</text><text x="488" y="612">Sep</text><text x="572" y="612">Nov</text>
+    </g>
+  </g>
+  <g>
+    <rect x="698" y="308" width="390" height="164" rx="16" fill="#f4f0e8" fill-opacity=".06"/>
+    <text x="722" y="342" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f0e8">Tren kunjungan</text>
+    <polyline points="722,424 770,404 818,414 866,382 914,392 962,356 1010,366 1058,338" fill="none" stroke="#2fbf6c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#2fbf6c"><circle cx="722" cy="424" r="5"/><circle cx="866" cy="382" r="5"/><circle cx="1010" cy="366" r="5"/><circle cx="1058" cy="338" r="5"/></g>
+  </g>
+  <g>
+    <rect x="698" y="490" width="390" height="164" rx="16" fill="#f4f0e8" fill-opacity=".06"/>
+    <text x="722" y="524" font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#f4f0e8">Kategori terlaris</text>
+    <g font-family="Poppins,Segoe UI,Arial,sans-serif" font-size="13" fill="#f4f0e8" fill-opacity=".8">
+      <text x="722" y="558">Elektronik</text><rect x="846" y="548" width="204" height="9" rx="4" fill="#f4f0e8" fill-opacity=".15"/><rect x="846" y="548" width="176" height="9" rx="4" fill="#2f5bff"/>
+      <text x="722" y="590">Fashion</text><rect x="846" y="580" width="204" height="9" rx="4" fill="#f4f0e8" fill-opacity=".15"/><rect x="846" y="580" width="138" height="9" rx="4" fill="#ff7a2f"/>
+      <text x="722" y="622">Rumah tangga</text><rect x="846" y="612" width="204" height="9" rx="4" fill="#f4f0e8" fill-opacity=".15"/><rect x="846" y="612" width="92" height="9" rx="4" fill="#2fbf6c"/>
+    </g>
+  </g>
+</svg>
